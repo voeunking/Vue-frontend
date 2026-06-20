@@ -1,4 +1,6 @@
-import api from './http'
+import api from 'axios'
+
+const API_URL = import.meta.env.VITE_API_URL
 
 export const fetchCategories = async () => {
     const { data } = await api.get('/categories')
